@@ -9,7 +9,7 @@ print(len(name))
 print(len(hobby))
 
 # Transforming and Printing Each one of the first string Usinf UpperCase, LowerCase and Title
-print("==== First Strings with Thre String Method ====") 
+print("====First Strings with Thre String Method====") 
 print(name.upper())
 print(name.lower())
 print(name.title())
