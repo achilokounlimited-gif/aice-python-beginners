@@ -7,7 +7,7 @@ item_price = 2500
 quantity = 4
 amount_paid = 15500
 
-print("===Arithmetic Operation Demonstrated as Follows:")
+print("===Arithmetic Operation Demonstrated  as Follows:")
 # 1. Using Addition (+)
 total_cost = item_price + amount_paid
 print("Addition (+):", total_cost)
