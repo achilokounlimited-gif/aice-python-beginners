@@ -1,0 +1,9 @@
+
+# Vim swap and backup files
+*.swp
+*.swo
+*.swx
+.*.swp
+.*.swo
+.*.swx
+*~
